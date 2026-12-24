@@ -2,9 +2,20 @@
 
 **Drop in your syllabi. Get every due date.**
 
+[![CI](https://github.com/mtrutschl/due/actions/workflows/ci.yml/badge.svg)](https://github.com/mtrutschl/due/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Due reads your course syllabi and puts every deadline in one place: an assignment tracker, a month calendar, a grade calculator, and a calendar file for Google Calendar, Apple Calendar or Outlook.
 
 It runs entirely in the browser. Syllabi are read on your device, assignments are saved in your browser's local storage, and nothing is uploaded.
+
+**[Try it](https://mtrutschl.github.io/due/)**
+
+![The assignment tracker, grouped by when things are due](docs/assignments.png)
+
+| Review what was found | Month calendar | Grade calculator |
+| --- | --- | --- |
+| ![Import review table](docs/import.png) | ![Calendar in dark mode](docs/calendar-dark.png) | ![Grades in dark mode](docs/grades-dark.png) |
 
 ## What it does
 
@@ -20,7 +31,7 @@ It runs entirely in the browser. Syllabi are read on your device, assignments ar
 There is no build step and there are no dependencies.
 
 ```sh
-git clone https://github.com/<you>/due
+git clone https://github.com/mtrutschl/due.git
 cd due
 npm start          # serves the folder at http://localhost:8000
 ```
@@ -71,6 +82,10 @@ These are the honest gaps, and good first issues:
 - A week view, and drag to reschedule in the calendar.
 - A subscription link that calendars can follow, instead of a one-off file.
 
+## Contributing
+
+The most useful contribution is a syllabus line the parser got wrong. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
-MIT
+[MIT](LICENSE)
