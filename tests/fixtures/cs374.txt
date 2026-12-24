@@ -1,0 +1,24 @@
+CS 374: Introduction to Algorithms
+Fall 2026
+Instructor: Dr. Ada Example
+Lectures: Tue/Thu 2:00-3:15 PM, 1404 Siebel
+Office hours: Wednesdays 3-4 pm
+
+Grading
+Homework: 25%
+Quizzes 10%
+Midterm 1 — 20%
+Midterm 2 — 20%
+Final exam ........ 25%
+Late homework loses 10% per day.
+Letter grades: A 90-100%, B 80-89%, C 70-79%
+
+Important dates
+Homework 1 due Friday, September 11 at 11:59 pm
+HW 2 due 9/25 by 5pm
+Midterm 1: Tuesday, October 6, 7:00-9:00 PM
+Midterm 2: Nov 10 (in class)
+No class Nov 23-27 (Thanksgiving break)
+Project proposal due Oct 20; final project due Dec 8
+Final exam: Thursday, December 17, 8:00-10:00 AM
+This syllabus was last updated August 20, 2026.

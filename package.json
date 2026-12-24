@@ -1,0 +1,13 @@
+{
+  "name": "due",
+  "version": "0.1.0",
+  "description": "Turn course syllabi into calendar deadlines and a grade calculator, entirely in the browser.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  },
+  "engines": { "node": ">=20" }
+}
