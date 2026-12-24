@@ -280,3 +280,45 @@ summary.group-head { cursor: pointer; list-style-position: inside; }
 
 .options { margin: 16px 0 26px; }
 .table td.muted { white-space: nowrap; }
+
+/* Minimal pass: less chrome, more whitespace. */
+.page { max-width: 760px; padding-top: 64px; }
+.footer { max-width: 760px; border-top: 0; text-align: center; padding-top: 0; }
+h1, .cal-head h1 { font-size: 26px; font-weight: 600; letter-spacing: -0.015em; margin-bottom: 6px; }
+.lede { font-size: 14px; margin-bottom: 26px; }
+.topbar { padding: 12px 20px; }
+.tabs button, .tabs button.active { background: none; font-weight: 400; }
+.tabs button:hover { background: none; }
+.tabs button.active { color: var(--fg); }
+.brand { font-weight: 600; }
+.brand-mark { display: none; }
+.dropzone { background: none; padding: 44px 16px; }
+.primary { box-shadow: none; background: var(--fg); color: var(--bg); }
+.primary:hover { background: color-mix(in srgb, var(--fg) 85%, var(--bg)); }
+.toolbar { margin-bottom: 26px; }
+.toolbar select, .options select, .options input[type='number'] { border-color: transparent; padding-left: 0; color: var(--muted); }
+.toolbar select:hover, .options select:hover { color: var(--fg); }
+.group { margin-bottom: 30px; }
+.group-head { border-bottom: 0; font-weight: 400; font-size: 12.5px; padding-bottom: 2px; }
+.task { border-bottom: 0; padding: 8px 6px; margin: 0 -6px; }
+.task-rel { min-width: 76px; }
+.section-head { border-bottom: 0; }
+.table th { border-bottom: 0; }
+.table td { border-bottom-color: transparent; }
+.table tbody tr:hover { background: none; }
+.calendar { border: 0; gap: 0; }
+.cal-weekday { border: 0; padding-bottom: 8px; text-align: right; }
+.cal-day { border: 0; border-top: 1px solid var(--line); min-height: 100px; }
+.cal-day.outside { background: none; }
+.cal-day.outside .cal-num { color: var(--line-strong); }
+.cal-day.today .cal-num { background: var(--fg); color: var(--bg); }
+.callout { background: none; border: 0; border-left: 2px solid var(--line-strong); border-radius: 0; padding: 2px 0 2px 12px; color: var(--muted); }
+.callout strong { color: var(--fg); }
+.pill { background: none; padding: 0; font-size: 12.5px; }
+.cal-item.pill { background: color-mix(in srgb, var(--hue) var(--pill-mix), transparent); padding: 2px 6px; }
+.chip { background: none; padding-left: 0; color: var(--muted); }
+.c-what { width: auto; min-width: 170px; }
+.source { max-width: 250px; }
+.table input[type='date'] { width: 128px; }
+.table input[type='time'] { width: 106px; }
+.table th, .table td { padding-left: 6px; padding-right: 6px; }

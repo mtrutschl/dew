@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Due: every deadline from your syllabi</title>
+    <title>Due</title>
     <meta name="description" content="Drop in your syllabi and get every deadline in a tracker and calendar. Runs entirely in your browser." />
     <script>
       // Set the theme before first paint so there is no flash.
@@ -39,7 +39,7 @@
           <select id="filter-course" aria-label="Filter by course"></select>
           <span id="progress" class="muted"></span>
           <span class="spacer"></span>
-          <button id="export" class="ghost" type="button">Export calendar file</button>
+          <button id="export" class="ghost" type="button">Export</button>
           <button id="new-item" class="primary" type="button">New</button>
         </div>
         <div id="tracker"></div>
@@ -60,25 +60,25 @@
       <!-- Grades -->
       <section data-view="grades" hidden>
         <h1>Grades</h1>
-        <p class="lede">Enter the scores you have so far to see what you need on the rest.</p>
+        <p class="lede">Enter your scores to see what you need on the rest.</p>
         <div id="grades"></div>
         <div class="row"><button id="add-course" class="ghost" type="button">+ Add a course</button></div>
       </section>
 
       <!-- Import -->
       <section data-view="import" hidden>
-        <h1>Every deadline, from your syllabi</h1>
-        <p class="lede">Drop in your syllabi and review what was found. Your files never leave this browser.</p>
+        <h1>Import</h1>
+        <p class="lede">Add a syllabus. Nothing leaves your browser.</p>
 
         <label id="dropzone" class="dropzone" for="file-input">
           <input id="file-input" type="file" accept=".pdf,.txt,.md,application/pdf,text/plain" multiple />
-          <span class="dropzone-title">Drop syllabus PDFs here</span>
-          <span class="dropzone-hint">or click to choose files (PDF or plain text)</span>
+          <span class="dropzone-title">Drop a syllabus</span>
+          <span class="dropzone-hint">PDF or text, or click to browse</span>
         </label>
 
         <div class="row actions">
-          <button id="paste-toggle" class="ghost" type="button">Paste text instead</button>
-          <button id="sample" class="ghost" type="button">Try a sample syllabus</button>
+          <button id="paste-toggle" class="ghost" type="button">Paste text</button>
+          <button id="sample" class="ghost" type="button">Try a sample</button>
         </div>
 
         <div id="paste-panel" class="panel" hidden>
@@ -111,10 +111,10 @@
 
         <div id="review" hidden>
           <div class="section-head">
-            <h2>Found in your syllabi</h2>
+            <h2>Found</h2>
             <span id="events-count" class="muted"></span>
           </div>
-          <p class="muted small">Check these against your syllabus. Click a date, time or title to change it. Unticked rows are left out.</p>
+          <p class="muted small">Check each row against your syllabus. Click to edit, untick to skip.</p>
           <div class="table-wrap">
             <table class="table" id="events-table">
               <thead>
@@ -124,14 +124,14 @@
             </table>
           </div>
           <div class="row end">
-            <button id="add-to-tracker" class="primary" type="button">Add to my assignments</button>
+            <button id="add-to-tracker" class="primary" type="button">Add to assignments</button>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <span>Open source. Everything is stored and processed on your device.</span>
+      <span>Stored on your device.</span>
     </footer>
 
     <dialog id="editor" class="dialog">
