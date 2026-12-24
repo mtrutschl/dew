@@ -6,7 +6,7 @@ Drop in your syllabi. Get every due date.
 
 Dew reads course syllabi and turns them into an assignment tracker, a calendar and a grade calculator. It runs in your browser and nothing is uploaded.
 
-**[Open Dew]([https://dew-weld.vercel.app])**
+**[Open Dew](https://dew-weld.vercel.app)**
 
 ## Features
 
