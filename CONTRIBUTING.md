@@ -1,10 +1,10 @@
 # Contributing
 
-Thanks for helping. Due has no build step and no dependencies, so getting started takes a minute:
+Thanks for helping. Dew has no build step and no dependencies, so getting started takes a minute:
 
 ```sh
-git clone https://github.com/mtrutschl/due.git
-cd due
+git clone https://github.com/mtrutschl/dew.git
+cd dew
 npm test      # Node 20 or later
 npm start     # http://localhost:8000
 ```
@@ -14,7 +14,7 @@ npm start     # http://localhost:8000
 This is the most valuable kind of report. Open an issue with:
 
 - the line (or few lines) of the syllabus, copied as text, with names removed
-- what Due produced
+- what Dew produced
 - what it should have produced
 
 Please do not attach whole syllabi unless you have permission to share them.

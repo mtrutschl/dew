@@ -1,12 +1,12 @@
-# Due
+# Dew
 
 Drop in your syllabi. Get every due date.
 
-![Due](docs/assignments.png)
+![Dew](docs/assignments.png)
 
-Due reads course syllabi and turns them into an assignment tracker, a calendar and a grade calculator. It runs in your browser and nothing is uploaded.
+Dew reads course syllabi and turns them into an assignment tracker, a calendar and a grade calculator. It runs in your browser and nothing is uploaded.
 
-**[Open Due](https://mtrutschl.github.io/due/)**
+**[Open Dew](https://mtrutschl.github.io/dew/)**
 
 ## Features
 
@@ -20,8 +20,8 @@ Due reads course syllabi and turns them into an assignment tracker, a calendar a
 ## Run locally
 
 ```sh
-git clone https://github.com/mtrutschl/due.git
-cd due
+git clone https://github.com/mtrutschl/dew.git
+cd dew
 npm start   # http://localhost:8000
 npm test
 ```

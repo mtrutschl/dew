@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Due</title>
+    <title>Dew</title>
     <meta name="description" content="Drop in your syllabi and get every deadline in a tracker and calendar. Runs entirely in your browser." />
     <script>
       // Set the theme before first paint so there is no flash.
       (function () {
         var saved = null;
-        try { saved = localStorage.getItem('due:theme'); } catch (e) {}
+        try { saved = localStorage.getItem('dew:theme'); } catch (e) {}
         var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
       })();
@@ -18,7 +18,7 @@
   </head>
   <body>
     <header class="topbar">
-      <span class="brand"><span class="brand-mark" aria-hidden="true"></span>Due</span>
+      <span class="brand"><span class="brand-mark" aria-hidden="true"></span>Dew</span>
       <nav class="tabs" aria-label="Views">
         <button type="button" data-tab="assignments">Assignments</button>
         <button type="button" data-tab="calendar">Calendar</button>

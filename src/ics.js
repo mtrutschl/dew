@@ -65,7 +65,7 @@ export function buildICS(events, opts = {}) {
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//due//EN',
+    'PRODID:-//dew//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${escapeText(opts.calendarName ?? 'Syllabus deadlines')}`,
@@ -73,7 +73,7 @@ export function buildICS(events, opts = {}) {
 
   for (const e of events) {
     const summary = e.course && !e.title.startsWith(e.course) ? `${e.course}: ${e.title}` : e.title;
-    lines.push('BEGIN:VEVENT', `UID:${e.id ?? compactDate(e.date)}-${compactDate(e.date)}@due`, `DTSTAMP:${now}`);
+    lines.push('BEGIN:VEVENT', `UID:${e.id ?? compactDate(e.date)}-${compactDate(e.date)}@dew`, `DTSTAMP:${now}`);
 
     if (e.allDay || !e.time) {
       lines.push(`DTSTART;VALUE=DATE:${compactDate(e.date)}`);

@@ -4,8 +4,8 @@ import {
 } from './src/index.js';
 
 const PDFJS_BASE = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/';
-const STORE_KEY = 'due:v1';
-const THEME_KEY = 'due:theme';
+const STORE_KEY = 'dew:v1';
+const THEME_KEY = 'dew:theme';
 const VIEWS = ['assignments', 'calendar', 'grades', 'import'];
 
 const SAMPLE = `CS 225: Data Structures
